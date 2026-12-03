@@ -1,4 +1,4 @@
-# Hi, I'm Samistha Sinha! 👋
+# Hi, I'm Samistha Ranjan! 👋
 
 ### BBA Marketing Student | Aspiring HR Professional
 
@@ -58,7 +58,7 @@ An academic project exploring the three important dimensions of sustainable busi
 
 ## 🌐 Connect With Me
 
-- 💼 LinkedIn: [Samistha Sinha](https://www.linkedin.com/in/samistha-sinha-535aa1451/)
+- 💼 LinkedIn: [Samistha Ranjan](https://www.linkedin.com/in/samistha-sinha-535aa1451/)
 - 🐙 GitHub: [@samisthasinha](https://github.com/samisthasinha)
 
 ---
