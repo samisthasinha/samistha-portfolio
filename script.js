@@ -305,7 +305,7 @@ window.addEventListener("load", () => {
     document.body.classList.add("loaded");
 
     console.log(
-        "%cWelcome to Samistha Sinha's Portfolio!",
+        "%cWelcome to Samistha Ranjan's Portfolio!",
         "color: #b58b78; font-size: 18px; font-weight: bold;"
     );
 
